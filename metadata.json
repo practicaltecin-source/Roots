@@ -1,0 +1,6 @@
+{
+  "name": "Pravasi Seva Desk",
+  "description": "Trusted remote Indian document clearance, Akshaya e-Seva facilitation, and NRI certificate processing without traveling back to India.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
